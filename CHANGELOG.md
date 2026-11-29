@@ -1,6 +1,6 @@
 # OPQ Changelog
 
-## master
+## v4.0.5 [2026-11-29]
 
 - [Fixed] Queue options use feeder PID identity instead of permanent dynamic atoms
 - [Fixed] Named queues accept both name and PID handles for options lookup
